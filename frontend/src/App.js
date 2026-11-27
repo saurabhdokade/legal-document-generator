@@ -1,8 +1,9 @@
 import React, { useEffect, useMemo, useState } from "react";
 import axios from "axios";
 import { jsPDF } from "jspdf";
+// https://legal-document-generator-j5jv.onrender.com/
 
-const API = "http://localhost:5000/api/documents";
+const API = "https://legal-document-generator-j5jv.onrender.com/api/documents";
 const emptyDirector = { name: "", din: "" };
 export default function App() {
     const [page, setPage] = useState("create"), [type, setType] = useState("Board Resolution");
